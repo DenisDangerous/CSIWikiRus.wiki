@@ -13,3 +13,4 @@ CSI поддерживает MIDI, MCU и OSC.
 Поддерживаются ПК (64-разрядная версия) и Mac (Catalina или более поздние версии, включая Apple Silicon).
 
 * [Обзор CSI](https://github.com/DenisDangerous/CSIWikiRus/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-CSI)
+* [Установка и настройка](https://github.com/DenisDangerous/CSIWikiRus/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0)
